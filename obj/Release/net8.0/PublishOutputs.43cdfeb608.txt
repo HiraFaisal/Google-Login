@@ -1,0 +1,8 @@
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\GoogleLogin.exe
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\GoogleLogin.dll
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\GoogleLogin.deps.json
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\GoogleLogin.runtimeconfig.json
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\GoogleLogin.pdb
+C:\Users\ALI\source\repos\GoogleLogin\obj\Release\net8.0\PubTmp\Out\Microsoft.AspNetCore.Authentication.Google.dll
