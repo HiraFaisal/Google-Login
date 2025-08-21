@@ -1,17 +1,13 @@
-Google Login 🚀
+# Google Login 🚀 - ASP.NET MVC Application
 
-This is an ASP.NET MVC application that lets users sign in using their Google account via OAuth authentication. It’s a simple and secure way to add Google login to your projects. 🔒✨
+This is an **ASP.NET MVC application** that allows users to sign in using their **Google account** via OAuth authentication.  
+It’s a simple and secure way to integrate **Google login** into your projects. 🔒✨
 
-How to Run This Application 🖥️
+---
 
-Clone the Repository 📥
-Clone this repo to your local machine and navigate into the project folder.
+## Features
 
-Get Google API Credentials 🔑
-Go to the Google Cloud Console → "APIs & Services" → "Credentials". Create a new OAuth Client ID for a web application. You will get a Client ID and Client Secret.
-
-Update Application Settings ✏️
-Open appsettings.json and replace the placeholders for ClientId and ClientSecret with the values from Google Cloud.
-
-Run the Application ▶️
-Start the application. Open the browser to the provided URL (usually http://localhost:5279) and log in using your Google account. 🎉
+- Login with Google account using OAuth 2.0
+- Secure authentication
+- Easy to set up and run
+- ASP.NET MVC architecture
